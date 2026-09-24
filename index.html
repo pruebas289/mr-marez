@@ -1,492 +1,373 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <meta name="theme-color" content="#0a2540">
-    <title>Mr. Ma-Rez · Marisquería del Pacífico</title>
-    <meta name="description" content="Mariscos frescos del Pacífico. Camarones, caldos, cocteles y la mejor tradición picosa. Mr. Ma-Rez Marisquería.">
-    <link rel="icon" type="image/png" href="imagenes/logo.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="MR. MAREZ — Marisquería premium en Acuamanala, Tlaxcala. Los mejores mariscos frescos, cocteles y especialidades del mar." />
+  <meta name="theme-color" content="#0a2540" />
+  <title>MR. MAREZ · Marisquería Premium · Acuamanala, Tlaxcala</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-    <!-- ===== PRELOADER ===== -->
-    <div class="preloader" id="preloader">
-        <div class="preloader-inner">
-            <div class="preloader-logo">
-                <img src="imagenes/logo.png" alt="Mr. Ma-Rez" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
-                <span class="preloader-logo-text" style="display:none;">Mr. Ma-Rez</span>
-            </div>
-            <div class="preloader-bar"><div class="preloader-bar-fill" id="preloaderFill"></div></div>
-            <p class="preloader-tag">Marisquería del Pacífico · Desde 1998</p>
-        </div>
+  <!-- PRELOADER -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-inner">
+      <img src="imagenes/logo.png" alt="MR. MAREZ" class="preloader-logo" onerror="this.style.display='none'">
+      <div class="preloader-text">MR. MAREZ</div>
+      <div class="preloader-bar"><span></span></div>
     </div>
+  </div>
 
-    <!-- ===== TOPBAR ===== -->
-    <div class="topbar">
-        <div class="container topbar-inner">
-            <span>📍 Tu dirección aquí</span>
-            <span class="topbar-divider">·</span>
-            <span>📞 (XXX) XXX-XXXX</span>
-            <span class="topbar-divider topbar-hide">·</span>
-            <span class="topbar-hide">🕒 Lun–Dom · 9:00 AM – 10:00 PM</span>
-        </div>
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#inicio" class="nav-logo">
+        <img src="imagenes/logo.png" alt="MR. MAREZ" onerror="this.style.display='none'">
+        <span>MR. MAREZ</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#inicio">Inicio</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#menu">Menú</a>
+        <a href="#galeria">Galería</a>
+        <a href="#ubicacion">Ubicación</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
     </div>
+  </header>
 
-    <!-- ===== OVERLAY MENÚ MÓVIL ===== -->
-    <div class="nav-overlay" id="navOverlay"></div>
-
-    <!-- ===== NAVBAR ===== -->
-    <nav class="navbar" id="navbar">
-        <div class="nav-container">
-            <a href="#inicio" class="nav-logo">
-                <img src="imagenes/logo.png" alt="Mr. Ma-Rez" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
-                <span class="logo-text" style="display:none;">Mr. Ma-Rez</span>
-            </a>
-            <ul class="nav-menu" id="navMenu">
-                <li><a href="#inicio">Inicio</a></li>
-                <li><a href="#nosotros">Nosotros</a></li>
-                <li><a href="#menu">Menú</a></li>
-                <li><a href="#galeria">Galería</a></li>
-                <li><a href="#contacto">Contacto</a></li>
-            </ul>
-            <a href="#contacto" class="nav-cta">Reservar mesa</a>
-            <div class="nav-toggle" id="navToggle" aria-label="Menú" role="button" tabindex="0">
-                <span></span><span></span><span></span>
-            </div>
-        </div>
-    </nav>
-
-    <!-- ===== HERO ===== -->
-    <section class="hero" id="inicio">
-        <div class="hero-bg" id="heroBg"></div>
-        <div class="hero-overlay"></div>
-        <div class="hero-particles">
-            <span></span><span></span><span></span><span></span><span></span><span></span>
-        </div>
-
-        <div class="hero-content">
-            <p class="hero-eyebrow">· Marisquería del Pacífico ·</p>
-            <h1 class="hero-title">
-                <span class="line">El sabor</span>
-                <span class="line italic">del mar</span>
-                <span class="line">en tu mesa.</span>
-            </h1>
-            <p class="hero-subtitle">Camarones frescos, caldos humeantes y esa tradición picosa que solo Mr. Ma-Rez sabe preparar.</p>
-            <div class="hero-buttons">
-                <a href="#menu" class="btn btn-primary">Ver el menú</a>
-                <a href="#contacto" class="btn btn-outline">Reservar mesa</a>
-            </div>
-        </div>
-
-        <div class="hero-scroll">
-            <span>Descubre</span>
-            <div class="hero-scroll-line"></div>
-        </div>
-    </section>
-
-    <!-- ===== MARQUEE ELEGANTE ===== -->
-    <div class="marquee">
-        <div class="marquee-track">
-            <span>Camarones</span><span class="dot">·</span>
-            <span>Caldos</span><span class="dot">·</span>
-            <span>Cocteles</span><span class="dot">·</span>
-            <span>Mojarras</span><span class="dot">·</span>
-            <span>Micheladas</span><span class="dot">·</span>
-            <span>Mariscos frescos</span><span class="dot">·</span>
-            <span>Camarones</span><span class="dot">·</span>
-            <span>Caldos</span><span class="dot">·</span>
-            <span>Cocteles</span><span class="dot">·</span>
-            <span>Mojarras</span><span class="dot">·</span>
-            <span>Micheladas</span><span class="dot">·</span>
-            <span>Mariscos frescos</span><span class="dot">·</span>
-        </div>
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg">
+      <img src="imagenes/menu/hero.jpg" alt="Mariscos frescos" onerror="this.style.display='none'">
+      <div class="hero-overlay"></div>
     </div>
+    <div class="hero-content">
+      <span class="hero-eyebrow">Acuamanala · Tlaxcala</span>
+      <h1 class="hero-title">El sabor del mar<br><em>en el corazón de Tlaxcala</em></h1>
+      <p class="hero-subtitle">Mariscos frescos, cocteles de autor y las mejores especialidades del Pacífico. Una experiencia premium en cada bocado.</p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn btn-primary">Ver Menú</a>
+        <a href="#ubicacion" class="btn btn-ghost">Cómo llegar</a>
+      </div>
+      <div class="hero-meta">
+        <div><strong>+15</strong><span>Años de tradición</span></div>
+        <div><strong>100%</strong><span>Fresco del día</span></div>
+        <div><strong>4.9★</strong><span>Clientes felices</span></div>
+      </div>
+    </div>
+    <div class="hero-scroll">Desliza<span></span></div>
+  </section>
 
-    <!-- ===== NOSOTROS ===== -->
-    <section class="nosotros" id="nosotros">
-        <div class="container">
-            <div class="nosotros-grid">
-                <div class="nosotros-images">
-                    <div class="img-main">
-                        <img src="https://images.unsplash.com/photo-1559737558-2f5a35f4523b?w=900&q=80" alt="Camarones frescos">
-                    </div>
-                    <div class="img-small">
-                        <img src="https://images.unsplash.com/photo-1615141982883-c7ad0e69fd62?w=600&q=80" alt="Mariscos">
-                    </div>
-                    <div class="nosotros-badge">
-                        <span class="badge-number">25</span>
-                        <span class="badge-label">Años de<br>tradición</span>
-                    </div>
-                </div>
-
-                <div class="nosotros-text">
-                    <p class="eyebrow">· Nuestra historia ·</p>
-                    <h2 class="section-title">
-                        Mariscos <em class="italic">frescos</em>,<br>
-                        tradición <em class="italic">picosa</em>.
-                    </h2>
-                    <p class="lead">En Mr. Ma-Rez seleccionamos cada mañana los mejores mariscos del Pacífico. Recetas de familia, sazón inconfundible y esa atención que te hace volver.</p>
-                    <p>Desde 1998 servimos caldos humeantes, camarones preparados al momento y micheladas que se han vuelto leyenda en la ciudad. Cada platillo es preparado con la misma pasión del primer día.</p>
-
-                    <div class="nosotros-features">
-                        <div class="feature">
-                            <div class="feature-icon">🐟</div>
-                            <div><strong>Fresco del día</strong><span>Directo del Pacífico</span></div>
-                        </div>
-                        <div class="feature">
-                            <div class="feature-icon">🌶️</div>
-                            <div><strong>Sazón picosa</strong><span>Receta familiar</span></div>
-                        </div>
-                        <div class="feature">
-                            <div class="feature-icon">👨‍🍳</div>
-                            <div><strong>Hecho al momento</strong><span>Sin prisas</span></div>
-                        </div>
-                        <div class="feature">
-                            <div class="feature-icon">🍺</div>
-                            <div><strong>Micheladas</strong><span>De la casa</span></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+  <!-- NOSOTROS -->
+  <section class="section about" id="nosotros">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Nuestra Historia</span>
+        <h2>Tradición marina,<br><em>elegancia costera</em></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="lead">En MR. MAREZ creemos que el mar merece respeto. Cada platillo nace de la pesca del día, seleccionada a mano y preparada con recetas que pasan de generación en generación.</p>
+          <p>Desde nuestro rincón en Acuamanala, llevamos el auténtico sabor costero a Tlaxcala. Un espacio donde la calidad, el servicio y la calidez se encuentran en cada mesa.</p>
+          <div class="about-features">
+            <div class="feature"><div class="feature-icon">🌊</div><h4>Fresco del día</h4><p>Selección directa de proveedores costeros.</p></div>
+            <div class="feature"><div class="feature-icon">👨‍🍳</div><h4>Cocina de autor</h4><p>Recetas tradicionales con toque contemporáneo.</p></div>
+            <div class="feature"><div class="feature-icon">✨</div><h4>Ambiente premium</h4><p>Diseño elegante, música cuidada, servicio atento.</p></div>
+          </div>
         </div>
-    </section>
-
-    <!-- ===== PARALLAX 1 ===== -->
-    <section class="parallax" style="background-image: url('https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?w=1920&q=80');">
-        <div class="parallax-overlay"></div>
-        <div class="parallax-content">
-            <p class="eyebrow light">· Del mar a tu mesa ·</p>
-            <h2 class="parallax-title">"Cada bocado<br>es un <em class="italic">recuerdo</em>."</h2>
-            <div class="parallax-line"></div>
+        <div class="about-image">
+          <img src="imagenes/menu/nosotros.jpg" alt="Cocina MR. MAREZ" onerror="this.src='https://images.unsplash.com/photo-1559339352-11d035aa65de?w=900&q=80'">
         </div>
-    </section>
+      </div>
+    </div>
+  </section>
 
-    <!-- ===== MENÚ ===== -->
-    <section class="menu" id="menu">
-        <div class="container">
-            <div class="menu-header">
-                <p class="eyebrow center">· Nuestra carta ·</p>
-                <h2 class="section-title center">Platillos que <em class="italic">enamoran</em></h2>
-                <p class="menu-sub">Selecciona una categoría y descubre nuestra especialidad</p>
-            </div>
+  <!-- MENU -->
+  <section class="section menu" id="menu">
+    <div class="container">
+      <div class="section-head center">
+        <span class="eyebrow">Nuestro Menú</span>
+        <h2>Especialidades <em>del mar</em></h2>
+        <p class="section-desc">Del ceviche al coctel, cada platillo está pensado para sorprenderte.</p>
+      </div>
 
-            <div class="menu-tabs" id="menuTabs">
-                <button class="tab active" data-tab="camarones">Camarones</button>
-                <button class="tab" data-tab="mojarras">Mojarras</button>
-                <button class="tab" data-tab="caldos">Caldos</button>
-                <button class="tab" data-tab="cocteles">Cocteles</button>
-                <button class="tab" data-tab="hamburguesas">Hamburguesas</button>
-                <button class="tab" data-tab="pizzas">Pizzas</button>
-                <button class="tab" data-tab="bebidas">Bebidas</button>
-                <button class="tab" data-tab="postres">Postres</button>
-            </div>
+      <div class="menu-tabs" id="menuTabs">
+        <button class="tab active" data-cat="todos">Todos</button>
+        <button class="tab" data-cat="cocteles">Cocteles</button>
+        <button class="tab" data-cat="ceviches">Ceviches</button>
+        <button class="tab" data-cat="calientes">Calientes</button>
+        <button class="tab" data-cat="especialidades">Especialidades</button>
+        <button class="tab" data-cat="bebidas">Bebidas</button>
+      </div>
 
-            <!-- CAMARONES -->
-            <div class="menu-content active" id="camarones">
-                <p class="menu-note">Todas las órdenes incluyen guarnición de papas a la francesa + ensalada + arroz (300 grs. aprox.)</p>
-                <div class="menu-grid">
-                    <div class="menu-item"><h3>Camarones al Mojo</h3><span class="price">$210</span></div>
-                    <div class="menu-item"><h3>Camarones a la Diabla</h3><span class="price">$210</span></div>
-                    <div class="menu-item"><h3>Camarones Empanizado</h3><span class="price">$220</span></div>
-                    <div class="menu-item"><h3>Camarones Mango Habanero</h3><span class="price">$220</span></div>
-                    <div class="menu-item"><h3>Camarones BBQ</h3><span class="price">$220</span></div>
-                    <div class="menu-item"><h3>Camarones Enchipotlados</h3><span class="price">$210</span></div>
-                    <div class="menu-item"><h3>Camarones al Tempura <small>con aderezo</small></h3><span class="price">$220</span></div>
-                    <div class="menu-item"><h3>Camarones al Ajillo</h3><span class="price">$210</span></div>
-                    <div class="menu-item"><h3>Camarones Piña Coco</h3><span class="price">$220</span></div>
-                    <div class="menu-item"><h3>Camarones Chiltepín</h3><span class="price">$210</span></div>
-                </div>
-            </div>
+      <div class="menu-grid" id="menuGrid">
+        <!-- Cocteles -->
+        <article class="dish" data-cat="cocteles">
+          <div class="dish-img"><img src="imagenes/menu/coctel-camaron.jpg" alt="Coctel de camarón" onerror="this.src='https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=800&q=80'"></div>
+          <div class="dish-body">
+            <div class="dish-head"><h3>Coctel de Camarón</h3><span class="price">$180</span></div>
+            <p>Camarón fresco, salsa roja de la casa, aguacate y galleta salada.</p>
+          </div>
+        </article>
 
-            <!-- MOJARRAS -->
-            <div class="menu-content" id="mojarras">
-                <p class="menu-note">Guarnición papas a la francesa + ensalada + arroz (depende su tamaño)</p>
-                <div class="menu-grid">
-                    <div class="menu-item with-sizes"><h3>Mojarras Fritas</h3><div class="sizes"><span>CH $230</span><span>MED $250</span><span>GDE $265</span></div></div>
-                    <div class="menu-item with-sizes"><h3>Mojarra Gratinada</h3><div class="sizes"><span>CH $250</span><span>MED $260</span><span>GDE $275</span></div></div>
-                    <div class="menu-item with-sizes"><h3>Mojarra a la Diabla</h3><div class="sizes"><span>CH $230</span><span>MED $250</span><span>GDE $265</span></div></div>
-                    <div class="menu-item with-sizes"><h3>Mojarra Enchipotlada</h3><div class="sizes"><span>CH $230</span><span>MED $250</span><span>GDE $265</span></div></div>
-                    <div class="menu-item with-sizes"><h3>Mojarra al Ajillo</h3><div class="sizes"><span>CH $230</span><span>MED $250</span><span>GDE $265</span></div></div>
-                    <div class="menu-item with-sizes"><h3>Mojarra Mango Habanero</h3><div class="sizes"><span>CH $230</span><span>MED $250</span><span>GDE $265</span></div></div>
-                    <div class="menu-item with-sizes"><h3>Mojarra Rellena de Mariscos</h3><div class="sizes"><span>CH $285</span><span>MED $310</span><span>GDE $340</span></div></div>
-                </div>
-            </div>
+        <article class="dish" data-cat="cocteles">
+          <div class="dish-img"><img src="imagenes/menu/coctel-pulpo.jpg" alt="Coctel de pulpo" onerror="this.src='https://images.unsplash.com/photo-1615141982883-c7ad0e69fd62?w=800&q=80'"></div>
+          <div class="dish-body">
+            <div class="dish-head"><h3>Coctel de Pulpo</h3><span class="price">$220</span></div>
+            <p>Pulpo tierno, limón, cilantro, jitomate y un toque de chile serrano.</p>
+          </div>
+        </article>
 
-            <!-- CALDOS -->
-            <div class="menu-content" id="caldos">
-                <div class="menu-grid">
-                    <div class="menu-item with-sizes"><h3>Sudador de Tarro <small>Picoso</small></h3><div class="sizes"><span>GDE $140</span></div></div>
-                    <div class="menu-item with-sizes"><h3>Caldo de Mariscos <small>Almeja, Pulpo, Calamar, Pescado, Jaiba, Camarón, Surimi</small></h3><div class="sizes"><span>GDE $160</span><span>CHICA $120</span></div></div>
-                    <div class="menu-item with-sizes"><h3>Caldo de Camarón</h3><div class="sizes"><span>GDE $160</span><span>CHICA $130</span></div></div>
-                    <div class="menu-item with-sizes"><h3>Cazuela Marisco "De la Casa"</h3><div class="sizes"><span>GDE $175</span><span>CHICA $135</span></div></div>
-                    <div class="menu-item with-sizes"><h3>Caldo de Pescado</h3><div class="sizes"><span>GDE $160</span><span>CHICA $120</span></div></div>
-                    <div class="menu-item with-sizes"><h3>Pozole de Mariscos</h3><div class="sizes"><span>GDE $170</span><span>CHICA $130</span></div></div>
-                    <div class="menu-item with-sizes"><h3>Cazuela Hawaiana <small>Piña, tocino, queso</small></h3><div class="sizes"><span>GDE $160</span><span>CHICA $120</span></div></div>
-                    <div class="menu-item with-sizes"><h3>Caldo de Camarón y Pulpo</h3><div class="sizes"><span>GDE $160</span><span>CHICA $120</span></div></div>
-                    <div class="menu-item with-sizes"><h3>Caldo de Camarón Jaiba</h3><div class="sizes"><span>GDE $160</span><span>CHICA $120</span></div></div>
-                </div>
-            </div>
+        <article class="dish" data-cat="cocteles">
+          <div class="dish-img"><img src="imagenes/menu/coctel-camaron-pulpo.jpg" alt="Campechana" onerror="this.src='https://images.unsplash.com/photo-1625943553852-781c6dd46faa?w=800&q=80'"></div>
+          <div class="dish-body">
+            <div class="dish-head"><h3>Campechana</h3><span class="price">$240</span></div>
+            <p>Camarón y pulpo en salsa campechana con aguacate y totopos.</p>
+          </div>
+        </article>
 
-            <!-- COCTELES -->
-            <div class="menu-content" id="cocteles">
-                <div class="menu-grid">
-                    <div class="menu-item with-sizes"><h3>Coctel de Camarón</h3><div class="sizes"><span>CH $130</span><span>MD $160</span><span>GDE $180</span></div></div>
-                    <div class="menu-item with-sizes"><h3>Coctel Tricampechano</h3><div class="sizes"><span>CH $130</span><span>MD $160</span><span>GDE $180</span></div></div>
-                    <div class="menu-item with-sizes"><h3>Coctel Camarón y Pulpo</h3><div class="sizes"><span>CH $130</span><span>MD $160</span><span>GDE $180</span></div></div>
-                    <div class="menu-item with-sizes"><h3>Coctel Ostión</h3><div class="sizes"><span>CH $130</span><span>MD $160</span><span>GDE $180</span></div></div>
-                    <div class="menu-item with-sizes"><h3>Coctel Pulpo</h3><div class="sizes"><span>CH $130</span><span>MD $160</span><span>GDE $180</span></div></div>
-                    <div class="menu-item with-sizes"><h3>Vuelve a la Vida</h3><div class="sizes"><span>GDE $190</span></div></div>
-                </div>
-            </div>
+        <!-- Ceviches -->
+        <article class="dish" data-cat="ceviches">
+          <div class="dish-img"><img src="imagenes/menu/ceviche-pescado.jpg" alt="Ceviche de pescado" onerror="this.src='https://images.unsplash.com/photo-1535399831218-d5bd36d1a6b3?w=800&q=80'"></div>
+          <div class="dish-body">
+            <div class="dish-head"><h3>Ceviche de Pescado</h3><span class="price">$190</span></div>
+            <p>Pescado blanco del día, limón, cebolla morada, cilantro y aguacate.</p>
+          </div>
+        </article>
 
-            <!-- HAMBURGUESAS -->
-            <div class="menu-content" id="hamburguesas">
-                <p class="menu-note">Incluyen jitomate, mayonesa, cátsup, mostaza, queso, lechuga, salchicha</p>
-                <div class="menu-grid">
-                    <div class="menu-item"><h3>Hamburguesa Champiñones y Habanero</h3><span class="price">$85</span></div>
-                    <div class="menu-item"><h3>Hamburguesa Hawaiana</h3><span class="price">$90</span></div>
-                    <div class="menu-item"><h3>Hamburguesa de Camarón</h3><span class="price">$115</span></div>
-                    <div class="menu-item"><h3>Hamburguesa de Arrachera</h3><span class="price">$105</span></div>
-                    <div class="menu-item"><h3>Torta de Milanesa Pollo/Cerdo</h3><span class="price">$75</span></div>
-                    <div class="menu-item"><h3>Torta de Carne Asada</h3><span class="price">$85</span></div>
-                </div>
-            </div>
+        <article class="dish" data-cat="ceviches">
+          <div class="dish-img"><img src="imagenes/menu/ceviche-camaron.jpg" alt="Ceviche de camarón" onerror="this.src='https://images.unsplash.com/photo-1607330289024-1535c6b4e1c1?w=800&q=80'"></div>
+          <div class="dish-body">
+            <div class="dish-head"><h3>Ceviche de Camarón</h3><span class="price">$210</span></div>
+            <p>Camarón fresco marinado en limón con toque de mango y habanero.</p>
+          </div>
+        </article>
 
-            <!-- PIZZAS -->
-            <div class="menu-content" id="pizzas">
-                <p class="menu-note">Pizzas individuales (4 rebanadas)</p>
-                <div class="menu-grid">
-                    <div class="menu-item"><h3>Pizza Hawaiana</h3><span class="price">$110</span></div>
-                    <div class="menu-item"><h3>Pizza de Pepperoni</h3><span class="price">$110</span></div>
-                    <div class="menu-item"><h3>Pizza de Mariscos</h3><span class="price">$135</span></div>
-                    <div class="menu-item"><h3>Pizza 4 Estaciones</h3><span class="price">$135</span></div>
-                </div>
-            </div>
+        <article class="dish" data-cat="ceviches">
+          <div class="dish-img"><img src="imagenes/menu/aguachile.jpg" alt="Aguachile" onerror="this.src='https://images.unsplash.com/photo-1625944525533-473f1a3d54e7?w=800&q=80'"></div>
+          <div class="dish-body">
+            <div class="dish-head"><h3>Aguachile Rojo</h3><span class="price">$230</span></div>
+            <p>Camarón en salsa de chile chiltepín, limón, pepino y cebolla.</p>
+          </div>
+        </article>
 
-            <!-- BEBIDAS -->
-            <div class="menu-content" id="bebidas">
-                <h3 class="menu-subtitle">Bebidas Preparadas</h3>
-                <div class="menu-grid">
-                    <div class="menu-item"><h3>Charro Negro</h3><span class="price">$75</span></div>
-                    <div class="menu-item"><h3>Margarita</h3><span class="price">$75</span></div>
-                    <div class="menu-item"><h3>Piña Colada</h3><span class="price">$80</span></div>
-                    <div class="menu-item"><h3>Pitufos</h3><span class="price">$75</span></div>
-                    <div class="menu-item"><h3>Paloma</h3><span class="price">$80</span></div>
-                    <div class="menu-item"><h3>Cantaritos</h3><span class="price">$80</span></div>
-                    <div class="menu-item"><h3>Alfonso XIII</h3><span class="price">$85</span></div>
-                    <div class="menu-item"><h3>Mojito</h3><span class="price">$80</span></div>
-                    <div class="menu-item"><h3>Medias de Ceda</h3><span class="price">$75</span></div>
-                    <div class="menu-item"><h3>Paris de Noche</h3><span class="price">$75</span></div>
-                    <div class="menu-item"><h3>Sangría Preparada</h3><span class="price">$85</span></div>
-                </div>
+        <!-- Calientes -->
+        <article class="dish" data-cat="calientes">
+          <div class="dish-img"><img src="imagenes/menu/tostada.jpg" alt="Tostadas" onerror="this.src='https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=800&q=80'"></div>
+          <div class="dish-body">
+            <div class="dish-head"><h3>Tostadas de Mariscos</h3><span class="price">$95</span></div>
+            <p>Elige: camarón, pulpo, pescado o mixta. Con crema, aguacate y salsa.</p>
+          </div>
+        </article>
 
-                <h3 class="menu-subtitle">Micheladas</h3>
-                <div class="menu-grid">
-                    <div class="menu-item"><h3>Michelada 1 L Cam. y Pulpo</h3><span class="price">$165</span></div>
-                    <div class="menu-item"><h3>Michelada 1 L Sencilla</h3><span class="price">$145</span></div>
-                    <div class="menu-item"><h3>Michelada 1/2 L Cam. Pulpo</h3><span class="price">$115</span></div>
-                    <div class="menu-item"><h3>Michelada 1/2 L Sencilla</h3><span class="price">$95</span></div>
-                    <div class="menu-item"><h3>Michelada 1 L Mango</h3><span class="price">$165</span></div>
-                    <div class="menu-item"><h3>Submarino Tequila + Cerveza</h3><span class="price">$90</span></div>
-                    <div class="menu-item"><h3>Michelada Completa + Botana</h3><span class="price">$215</span></div>
-                    <div class="menu-item"><h3>Cahuama con Sal y Limón</h3><span class="price">$105</span></div>
-                    <div class="menu-item"><h3>Cerveza de Medio</h3><span class="price">$55</span></div>
-                </div>
+        <article class="dish" data-cat="calientes">
+          <div class="dish-img"><img src="imagenes/menu/tacos-gobernador.jpg" alt="Tacos gobernador" onerror="this.src='https://images.unsplash.com/photo-1613514785940-daed07799d9b?w=800&q=80'"></div>
+          <div class="dish-body">
+            <div class="dish-head"><h3>Tacos Gobernador</h3><span class="price">$160</span></div>
+            <p>Tortilla de harina, camarón, queso gratinado y chile poblano.</p>
+          </div>
+        </article>
 
-                <h3 class="menu-subtitle">Bebidas Calientes</h3>
-                <div class="menu-grid">
-                    <div class="menu-item"><h3>Chocolate Caliente</h3><span class="price">$65</span></div>
-                    <div class="menu-item"><h3>Café con Leche</h3><span class="price">$65</span></div>
-                    <div class="menu-item"><h3>Agua p/ Café o Té</h3><span class="price">$35</span></div>
-                    <div class="menu-item"><h3>Leche de Fresa</h3><span class="price">$60</span></div>
-                    <div class="menu-item"><h3>Chocolate Caliente con Vino</h3><span class="price">$90</span></div>
-                </div>
+        <article class="dish" data-cat="calientes">
+          <div class="dish-img"><img src="imagenes/menu/empanadas.jpg" alt="Empanadas de camarón" onerror="this.src='https://images.unsplash.com/photo-1601050690597-df0568f70950?w=800&q=80'"></div>
+          <div class="dish-body">
+            <div class="dish-head"><h3>Empanadas de Camarón</h3><span class="price">$140</span></div>
+            <p>Masa crujiente rellena de camarón, queso y sazón de la casa.</p>
+          </div>
+        </article>
 
-                <h3 class="menu-subtitle">Bebidas Frías</h3>
-                <div class="menu-grid">
-                    <div class="menu-item"><h3>Frappé Oreo</h3><span class="price">$75</span></div>
-                    <div class="menu-item"><h3>Frappé Capuchino</h3><span class="price">$75</span></div>
-                    <div class="menu-item"><h3>Frappé Fresa</h3><span class="price">$75</span></div>
-                    <div class="menu-item"><h3>Frappé Kinder</h3><span class="price">$90</span></div>
-                    <div class="menu-item"><h3>Frappé Carlos V</h3><span class="price">$75</span></div>
-                    <div class="menu-item"><h3>Limonada</h3><span class="price">$65</span></div>
-                    <div class="menu-item"><h3>Naranjada</h3><span class="price">$65</span></div>
-                    <div class="menu-item"><h3>Rusa</h3><span class="price">$60</span></div>
-                    <div class="menu-item"><h3>Refresco de Sabor</h3><span class="price">$35</span></div>
-                    <div class="menu-item"><h3>Coca Cola</h3><span class="price">$35</span></div>
-                </div>
+        <!-- Especialidades -->
+        <article class="dish dish-featured" data-cat="especialidades">
+          <div class="dish-badge">⭐ Especialidad</div>
+          <div class="dish-img"><img src="imagenes/menu/molcajete.jpg" alt="Molcajete marino" onerror="this.src='https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?w=800&q=80'"></div>
+          <div class="dish-body">
+            <div class="dish-head"><h3>Molcajete Marino</h3><span class="price">$450</span></div>
+            <p>Camarón, pulpo, pescado, callo de hacha y arrachera. Para compartir.</p>
+          </div>
+        </article>
 
-                <h3 class="menu-subtitle">Jarra de Agua</h3>
-                <div class="menu-grid">
-                    <div class="menu-item"><h3>Piña</h3><span class="price">$100</span></div>
-                    <div class="menu-item"><h3>Naranjada</h3><span class="price">$100</span></div>
-                    <div class="menu-item"><h3>Piña Coco</h3><span class="price">$100</span></div>
-                    <div class="menu-item"><h3>Limón</h3><span class="price">$100</span></div>
-                    <div class="menu-item"><h3>Pepino</h3><span class="price">$100</span></div>
-                </div>
-            </div>
+        <article class="dish" data-cat="especialidades">
+          <div class="dish-img"><img src="imagenes/menu/parrillada.jpg" alt="Parrillada de mariscos" onerror="this.src='https://images.unsplash.com/photo-1559847844-5315695dadae?w=800&q=80'"></div>
+          <div class="dish-body">
+            <div class="dish-head"><h3>Parrillada de Mariscos</h3><span class="price">$520</span></div>
+            <p>Selección del chef: camarón, pulpo, pescado y vegetales a la parrilla.</p>
+          </div>
+        </article>
 
-            <!-- POSTRES -->
-            <div class="menu-content" id="postres">
-                <div class="menu-grid">
-                    <div class="menu-item"><h3>Waffles con Chocolate y Chantillín</h3><span class="price">$85</span></div>
-                    <div class="menu-item"><h3>Waffles con Rompope y Chantillín</h3><span class="price">$85</span></div>
-                    <div class="menu-item"><h3>Helado Frito</h3><span class="price">$45</span></div>
-                    <div class="menu-item"><h3>Rol de Canela Tres Leches</h3><span class="price">$45</span></div>
-                    <div class="menu-item"><h3>Duraznos con Crema o Rompope</h3><span class="price">$85</span></div>
-                    <div class="menu-item"><h3>Duraznos Flameados y Rompope</h3><span class="price">$100</span></div>
-                </div>
-            </div>
+        <article class="dish" data-cat="especialidades">
+          <div class="dish-img"><img src="imagenes/menu/pulpo.jpg" alt="Pulpo a las brasas" onerror="this.src='https://images.unsplash.com/photo-1615141982883-c7ad0e69fd62?w=800&q=80'"></div>
+          <div class="dish-body">
+            <div class="dish-head"><h3>Pulpo a las Brasas</h3><span class="price">$380</span></div>
+            <p>Pulpo entero, aceite de oliva, ajo, perejil y papas al romero.</p>
+          </div>
+        </article>
+
+        <!-- Bebidas -->
+        <article class="dish" data-cat="bebidas">
+          <div class="dish-img"><img src="imagenes/menu/michelada.jpg" alt="Michelada" onerror="this.src='https://images.unsplash.com/photo-1608270586620-248524c67de9?w=800&q=80'"></div>
+          <div class="dish-body">
+            <div class="dish-head"><h3>Michelada de la Casa</h3><span class="price">$85</span></div>
+            <p>Cerveza, limón, salsas, clamato y escarchado de chile.</p>
+          </div>
+        </article>
+
+        <article class="dish" data-cat="bebidas">
+          <div class="dish-img"><img src="imagenes/menu/limonada.jpg" alt="Limonada" onerror="this.src='https://images.unsplash.com/photo-1621263764928-df1444c5e859?w=800&q=80'"></div>
+          <div class="dish-body">
+            <div class="dish-head"><h3>Limonada Mineral</h3><span class="price">$55</span></div>
+            <p>Limón recién exprimido, agua mineral y un toque de menta.</p>
+          </div>
+        </article>
+
+        <article class="dish" data-cat="bebidas">
+          <div class="dish-img"><img src="imagenes/menu/mezcal.jpg" alt="Mezcal" onerror="this.src='https://images.unsplash.com/photo-1516535794938-6063878f08cc?w=800&q=80'"></div>
+          <div class="dish-body">
+            <div class="dish-head"><h3>Mezcal Artesanal</h3><span class="price">$120</span></div>
+            <p>Selección de mezcales oaxaqueños con sal de gusano y naranja.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="menu-cta">
+        <a href="https://wa.me/522461234567?text=Hola%20MR.%20MAREZ,%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener" class="btn btn-primary">Pedir por WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERIA -->
+  <section class="section galeria" id="galeria">
+    <div class="container">
+      <div class="section-head center">
+        <span class="eyebrow">Galería</span>
+        <h2>Momentos <em>que se saborean</em></h2>
+      </div>
+      <div class="gallery-grid">
+        <div class="g-item g-tall"><img src="imagenes/menu/galeria1.jpg" alt="" onerror="this.src='https://images.unsplash.com/photo-1559339352-11d035aa65de?w=800&q=80'"></div>
+        <div class="g-item"><img src="imagenes/menu/galeria2.jpg" alt="" onerror="this.src='https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=800&q=80'"></div>
+        <div class="g-item"><img src="imagenes/menu/galeria3.jpg" alt="" onerror="this.src='https://images.unsplash.com/photo-1615141982883-c7ad0e69fd62?w=800&q=80'"></div>
+        <div class="g-item g-wide"><img src="imagenes/menu/galeria4.jpg" alt="" onerror="this.src='https://images.unsplash.com/photo-1535399831218-d5bd36d1a6b3?w=800&q=80'"></div>
+        <div class="g-item"><img src="imagenes/menu/galeria5.jpg" alt="" onerror="this.src='https://images.unsplash.com/photo-1625943553852-781c6dd46faa?w=800&q=80'"></div>
+        <div class="g-item"><img src="imagenes/menu/galeria6.jpg" alt="" onerror="this.src='https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?w=800&q=80'"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIOS -->
+  <section class="section testimonios">
+    <div class="container">
+      <div class="section-head center">
+        <span class="eyebrow">Testimonios</span>
+        <h2>Lo que dicen <em>nuestros clientes</em></h2>
+      </div>
+      <div class="testi-grid">
+        <blockquote class="testi">
+          <p>"El mejor coctel de camarón que he probado en Tlaxcala. El ambiente es elegante y el servicio impecable."</p>
+          <footer><strong>María Fernanda R.</strong><span>Puebla</span></footer>
+        </blockquote>
+        <blockquote class="testi">
+          <p>"Vale la pena el viaje desde la capital. El molcajete marino es espectacular, para compartir en familia."</p>
+          <footer><strong>Jorge L.</strong><span>CDMX</span></footer>
+        </blockquote>
+        <blockquote class="testi">
+          <p>"Atención de primera, mariscos fresquísimos y precios justos. Ya es nuestro lugar favorito."</p>
+          <footer><strong>Ana Sofía M.</strong><span>Tlaxcala</span></footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- UBICACION -->
+  <section class="section ubicacion" id="ubicacion">
+    <div class="container">
+      <div class="section-head center">
+        <span class="eyebrow">Visítanos</span>
+        <h2>Estamos <em>cerca de ti</em></h2>
+      </div>
+      <div class="ubicacion-grid">
+        <div class="map-wrap">
+          <iframe
+            src="https://www.google.com/maps?q=Carretera+V%C3%ADa+Corta+Santa+Ana+Puebla+Km+19,+Acuamanala,+Tlaxcala&output=embed"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
         </div>
-    </section>
-
-    <!-- ===== PARALLAX 2 ===== -->
-    <section class="parallax" style="background-image: url('https://images.unsplash.com/photo-1615141982883-c7ad0e69fd62?w=1920&q=80');">
-        <div class="parallax-overlay"></div>
-        <div class="parallax-content">
-            <p class="eyebrow light">· La experiencia ·</p>
-            <h2 class="parallax-title">"Sabor que te hace<br><em class="italic">volver a la vida</em>."</h2>
-            <div class="parallax-line"></div>
+        <div class="info-card">
+          <h3>MR. MAREZ</h3>
+          <p class="info-line"><span>📍</span> Carretera Vía Corta Santa Ana Puebla Km 19, Acuamanala, 90860, Tlaxcala. Pasando Teolocholco, fábrica Coast.</p>
+          <p class="info-line"><span>🕒</span> Lun a Dom · 11:00 am – 9:00 pm</p>
+          <p class="info-line"><span>📞</span> <a href="tel:+522461234567">+52 246 123 4567</a></p>
+          <p class="info-line"><span>💬</span> <a href="https://wa.me/522461234567" target="_blank" rel="noopener">WhatsApp directo</a></p>
+          <a class="btn btn-primary btn-block" href="https://www.google.com/maps/dir/?api=1&destination=Carretera+V%C3%ADa+Corta+Santa+Ana+Puebla+Km+19,+Acuamanala,+Tlaxcala" target="_blank" rel="noopener">Abrir en Google Maps</a>
         </div>
-    </section>
+      </div>
+    </div>
+  </section>
 
-    <!-- ===== GALERÍA ===== -->
-    <section class="galeria" id="galeria">
-        <div class="container">
-            <div class="menu-header">
-                <p class="eyebrow center">· Galería ·</p>
-                <h2 class="section-title center">Nuestros <em class="italic">platillos</em></h2>
-                <p class="menu-sub">Una muestra de lo que encontrarás en Mr. Ma-Rez</p>
-            </div>
-
-            <div class="galeria-grid">
-                <div class="gal-item gal-1">
-                    <img src="https://images.unsplash.com/photo-1625943553852-781c6dd46faa?w=1000&q=80" alt="Camarones">
-                    <div class="gal-overlay"><span>Camarones</span></div>
-                </div>
-                <div class="gal-item gal-2">
-                    <img src="https://images.unsplash.com/photo-1559737558-2f5a35f4523b?w=700&q=80" alt="Cocteles">
-                    <div class="gal-overlay"><span>Cocteles</span></div>
-                </div>
-                <div class="gal-item gal-3">
-                    <img src="https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?w=700&q=80" alt="Caldos">
-                    <div class="gal-overlay"><span>Caldos</span></div>
-                </div>
-                <div class="gal-item gal-4">
-                    <img src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?w=1000&q=80" alt="Micheladas">
-                    <div class="gal-overlay"><span>Micheladas</span></div>
-                </div>
-                <div class="gal-item gal-5">
-                    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=700&q=80" alt="Pizzas">
-                    <div class="gal-overlay"><span>Pizzas</span></div>
-                </div>
-            </div>
+  <!-- CONTACTO / RESERVA -->
+  <section class="section contacto" id="contacto">
+    <div class="container">
+      <div class="cta-box">
+        <span class="eyebrow light">Reservaciones</span>
+        <h2>Reserva tu mesa hoy</h2>
+        <p>Atención personalizada para eventos, cumpleaños y ocasiones especiales.</p>
+        <div class="cta-actions">
+          <a href="https://wa.me/522461234567?text=Hola,%20quiero%20reservar%20una%20mesa%20en%20MR.%20MAREZ" target="_blank" rel="noopener" class="btn btn-gold">Reservar por WhatsApp</a>
+          <a href="tel:+522461234567" class="btn btn-outline-light">Llamar ahora</a>
         </div>
-    </section>
+      </div>
+    </div>
+  </section>
 
-    <!-- ===== TESTIMONIOS ===== -->
-    <section class="testimonios">
-        <div class="container">
-            <div class="menu-header">
-                <p class="eyebrow center">· Testimonios ·</p>
-                <h2 class="section-title center">Lo que dicen <em class="italic">nuestros clientes</em></h2>
-            </div>
-
-            <div class="testi-grid">
-                <div class="testi-card">
-                    <div class="testi-stars">★★★★★</div>
-                    <p class="testi-text">"Los mejores camarones a la diabla que he probado. El sabor picante es perfecto y el servicio excelente. Ya somos clientes fieles."</p>
-                    <div class="testi-author">
-                        <div class="testi-avatar">MG</div>
-                        <div><strong>María González</strong><span>Cliente frecuente</span></div>
-                    </div>
-                </div>
-                <div class="testi-card">
-                    <div class="testi-stars">★★★★★</div>
-                    <p class="testi-text">"Las micheladas son legendarias y los caldos te devuelven el alma. Ambiente familiar, precios justos y sabor inigualable."</p>
-                    <div class="testi-author">
-                        <div class="testi-avatar">CM</div>
-                        <div><strong>Carlos Mendoza</strong><span>Visitante</span></div>
-                    </div>
-                </div>
-                <div class="testi-card">
-                    <div class="testi-stars">★★★★★</div>
-                    <p class="testi-text">"Vine por recomendación y no me arrepiento. Los cocteles de camarón son enormes, frescos y deliciosos. 100% recomendado."</p>
-                    <div class="testi-author">
-                        <div class="testi-avatar">AT</div>
-                        <div><strong>Ana Torres</strong><span>Primera visita</span></div>
-                    </div>
-                </div>
-            </div>
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-logo">
+          <img src="imagenes/logo.png" alt="MR. MAREZ" onerror="this.style.display='none'">
+          <span>MR. MAREZ</span>
         </div>
-    </section>
+        <p class="footer-desc">Marisquería premium en Acuamanala, Tlaxcala. Sabor del mar, tradición y elegancia.</p>
+      </div>
+      <div>
+        <h4>Explora</h4>
+        <ul><li><a href="#menu">Menú</a></li><li><a href="#galeria">Galería</a></li><li><a href="#nosotros">Nosotros</a></li><li><a href="#ubicacion">Ubicación</a></li></ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="tel:+522461234567">+52 246 123 4567</a></li>
+          <li><a href="https://wa.me/522461234567" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li>Acuamanala, Tlaxcala</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Síguenos</h4>
+        <ul>
+          <li><a href="#" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="#" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="#" target="_blank" rel="noopener">TikTok</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> MR. MAREZ · Todos los derechos reservados.</p>
+    </div>
+  </footer>
 
-    <!-- ===== CTA FINAL ===== -->
-    <section class="cta-final">
-        <div class="cta-final-bg"></div>
-        <div class="cta-final-content">
-            <p class="eyebrow light center">· Reserva ahora ·</p>
-            <h2>¿Listo para probar<br>el <em class="italic">auténtico sabor del mar</em>?</h2>
-            <p>Te esperamos con la mejor atención y los mariscos más frescos de la ciudad.</p>
-            <div class="cta-buttons">
-                <a href="tel:+525500000000" class="btn btn-primary">📞 Llamar ahora</a>
-                <a href="https://wa.me/525500000000" target="_blank" rel="noopener" class="btn btn-outline">💬 WhatsApp</a>
-            </div>
-        </div>
-    </section>
+  <!-- WhatsApp flotante -->
+  <a class="wa-float" href="https://wa.me/522461234567?text=Hola%20MR.%20MAREZ" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg viewBox="0 0 32 32" width="26" height="26" fill="currentColor"><path d="M16 .4C7.4.4.4 7.4.4 16c0 2.8.7 5.5 2.1 7.9L.3 31.6l7.9-2.1c2.3 1.3 5 1.9 7.8 1.9 8.6 0 15.6-7 15.6-15.6S24.6.4 16 .4zm0 28.4c-2.5 0-4.9-.7-7-1.9l-.5-.3-4.7 1.2 1.3-4.6-.3-.5C3.5 20.5 2.8 18.3 2.8 16 2.8 8.7 8.7 2.8 16 2.8S29.2 8.7 29.2 16 23.3 28.8 16 28.8zm7.3-9.6c-.4-.2-2.4-1.2-2.7-1.3-.3-.1-.6-.2-.9.2s-1 1.3-1.3 1.6c-.2.3-.5.3-.9.1-.4-.2-1.7-.6-3.2-2-1.2-1-2-2.3-2.2-2.7-.2-.4 0-.6.2-.8.2-.2.4-.5.6-.7.2-.2.3-.4.4-.6.1-.2 0-.4 0-.6-.1-.2-.9-2.2-1.2-3-.3-.8-.6-.7-.9-.7h-.8c-.3 0-.7.1-1 .5s-1.3 1.3-1.3 3.2 1.3 3.7 1.5 4c.2.3 2.6 4 6.3 5.6.9.4 1.6.6 2.1.8.9.3 1.7.2 2.3.1.7-.1 2.4-1 2.7-1.9.3-.9.3-1.7.2-1.9-.1-.2-.4-.3-.8-.5z"/></svg>
+  </a>
 
-    <!-- ===== FOOTER ===== -->
-    <footer class="footer" id="contacto">
-        <div class="container">
-            <div class="footer-grid">
-                <div class="footer-col footer-brand">
-                    <img src="imagenes/logo.png" alt="Mr. Ma-Rez" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
-                    <h3 class="footer-brand-text" style="display:none;">Mr. Ma-Rez</h3>
-                    <p>Tradición, sabor y frescura del mar en cada platillo. Te esperamos con la mejor atención.</p>
-                    <div class="footer-social">
-                        <a href="#" aria-label="Facebook">f</a>
-                        <a href="#" aria-label="Instagram">ig</a>
-                        <a href="#" aria-label="WhatsApp">wa</a>
-                    </div>
-                </div>
-                <div class="footer-col">
-                    <h4>Contacto</h4>
-                    <p>📍 Tu dirección aquí</p>
-                    <p>📞 (XXX) XXX-XXXX</p>
-                    <p>✉️ hola@mrmarez.com</p>
-                </div>
-                <div class="footer-col">
-                    <h4>Horario</h4>
-                    <p>Lunes a Domingo</p>
-                    <p>9:00 AM – 10:00 PM</p>
-                    <p>Desayunos 9:00 – 12:00</p>
-                </div>
-                <div class="footer-col">
-                    <h4>Síguenos</h4>
-                    <p>@Mr_Marez_Mx</p>
-                    <p>Mr. Marez Mariscos</p>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>© 2026 Mr. Ma-Rez Mariscos · Todos los derechos reservados</p>
-                <p class="footer-pay">💳 Aceptamos tarjeta + comisión del 4%</p>
-            </div>
-        </div>
-    </footer>
+  <!-- Back to top -->
+  <button class="to-top" id="toTop" aria-label="Volver arriba">↑</button>
 
-    <!-- WhatsApp flotante -->
-    <a href="https://wa.me/525500000000" class="whatsapp-float" target="_blank" rel="noopener" aria-label="WhatsApp">
-        <svg viewBox="0 0 24 24" fill="currentColor" width="26" height="26"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
-    </a>
-
-    <!-- Botón volver arriba -->
-    <button class="back-to-top" id="backToTop" aria-label="Volver arriba">↑</button>
-
-    <script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
