@@ -143,7 +143,7 @@ h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.05;letter-spac
   </div>
 </nav>
 <div class="mnav" id="mnav">
-  <a href="#nosotros">Nosotros</a><a href="#especialidades">Especialidades</a><a href="#giro">Platillos 360°</a><a href="#menu">Menú</a><a href="#galeria">Galería</a><a href="#visitanos">Visítanos</a>
+  <a href="#nosotros">Nosotros</a><a href="#especialidades">Especialidades</a><a href="#giro">Platillos 360°</a><a href="#menu">Menú</a><a href="#galeria">Galería</a><a href="#visitanos">Visítanos</a><a href="#" data-rifa>Rifa navideña</a>
   <p>Lun–Dom · 9:00 a 22:00 · +52 246 209 0082</p>
 </div>
 
@@ -232,6 +232,8 @@ h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.05;letter-spac
       <svg viewBox="0 0 600 600" data-octo="back" aria-hidden="true"></svg>
       <div class="port"><div class="glass" id="glass">
         <img src="imagenes/menu/Multimedia%20(1).jpg" alt="Camarones a la diabla" class="on">
+        <img src="imagenes/menu/coctel-empanizados.jpg" alt="Coctel y camarones empanizados">
+        <img src="imagenes/menu/mojarra-frita.jpg" alt="Mojarra frita">
         <img src="imagenes/menu/Multimedia%20(13).jpg" alt="Coctel de camarón">
         <img src="imagenes/menu/Multimedia%20(9).jpg" alt="Especialidad de camarón">
         <img src="imagenes/menu/Multimedia%20(6).jpg" alt="Mojarra frita">
@@ -261,6 +263,27 @@ h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.05;letter-spac
 </style>
 <div class="mq" aria-hidden="true"><div><span>Camarones</span><span>Caldos</span><span>Cocteles</span><span>Mojarras</span><span>Micheladas</span><span>Mariscos frescos</span><span>Camarones</span><span>Caldos</span><span>Cocteles</span><span>Mojarras</span><span>Micheladas</span><span>Mariscos frescos</span></div></div>
 <div class="mq b" aria-hidden="true"><div><span>Hecho al momento</span><span>Sazón picosa</span><span>Receta familiar</span><span>Desde 2021</span><span>Hecho al momento</span><span>Sazón picosa</span><span>Receta familiar</span><span>Desde 2021</span></div></div>
+
+<!-- ============ PROMO: RIFA CHAROLA NAVIDEÑA ============ -->
+<style>
+.promo{position:relative;z-index:1;background:var(--ink);padding:40px 0 64px;margin-top:-8px}
+.promo-in{display:flex;align-items:center;gap:16px;width:min(780px,100%);margin:0 auto;padding:12px 14px 12px 12px;border-radius:24px;background:linear-gradient(105deg,#0d4a59,#072a36 60%);border:1px solid rgba(212,242,90,.4);text-align:left;color:var(--foam);box-shadow:0 20px 50px -30px rgba(212,242,90,.5);transition:transform .4s var(--ease),box-shadow .4s}
+.promo-in:hover{transform:translateY(-4px);box-shadow:0 26px 60px -26px rgba(212,242,90,.6)}
+.promo-in img{flex:none;width:84px;height:84px;border-radius:18px;object-fit:cover}
+.promo-in b{display:block;font-family:var(--display);font-size:clamp(1.05rem,2.2vw,1.35rem);line-height:1.15}
+.promo-in span{display:block;font-size:.9rem;color:rgba(238,246,242,.75);margin-top:4px}
+.promo-in em{flex:none;margin-left:auto;font-style:normal;font-weight:800;font-size:.9rem;background:var(--lime);color:var(--ink);border-radius:100px;padding:10px 16px;white-space:nowrap}
+@media(max-width:560px){.promo-in{flex-wrap:wrap}.promo-in img{width:64px;height:64px}.promo-in>div{flex:1}.promo-in em{width:100%;text-align:center;margin:0}}
+</style>
+<section class="promo" id="promo" aria-label="Rifa navideña">
+  <div class="wrap">
+    <button class="promo-in" type="button" data-rifa>
+      <img src="imagenes/promo/charola-navidena.jpg" alt="" loading="lazy">
+      <div><b>Rifa navideña: gana una charola de mariscos</b><span>Comparte, etiquétanos y junta likes · 3 ganadores · hasta el 24 de diciembre</span></div>
+      <em>Participar</em>
+    </button>
+  </div>
+</section>
 
 <!-- ============ NOSOTROS ============ -->
 <style>
@@ -343,10 +366,11 @@ h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.05;letter-spac
     <div class="arrows"><button id="prev" aria-label="Anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><button id="next" aria-label="Siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
   </div>
   <div class="track" id="track">
+    <article class="card"><img src="imagenes/menu/coctel-empanizados.jpg" alt="Coctel de camarón con aguacate y camarones empanizados" loading="lazy"><span class="num">Nuevo</span><div class="in"><h3>Coctel y Camarones Empanizados</h3><p>La pareja favorita: coctel con aguacate y camarones dorados.</p><span class="price">$130 · $220</span></div></article>
+    <article class="card"><img src="imagenes/menu/mojarra-frita.jpg" alt="Mojarra frita con aguacate" loading="lazy"><span class="num">Nuevo</span><div class="in"><h3>Mojarra Frita</h3><p>Dorada y crujiente, con aguacate, ensalada, papas y arroz.</p><span class="price">desde $230</span></div></article>
     <article class="card"><img src="imagenes/menu/Multimedia%20(1).jpg" alt="Camarones a la diabla" loading="lazy"><span class="num">Picosos</span><div class="in"><h3>Camarones a la Diabla</h3><p>Con papas, ensalada y arroz.</p><span class="price">$210</span></div></article>
     <article class="card"><img src="imagenes/menu/Multimedia%20(19).jpg" alt="Camarones empanizados" loading="lazy"><span class="num">Crujientes</span><div class="in"><h3>Camarones Empanizados</h3><p>Dorados y jugosos, con guarnición completa.</p><span class="price">$220</span></div></article>
     <article class="card"><img src="imagenes/menu/Multimedia%20(13).jpg" alt="Coctel de camarón" loading="lazy"><span class="num">Clásico</span><div class="in"><h3>Coctel de Camarón</h3><p>Chico, mediano o grande, con aguacate.</p><span class="price">desde $130</span></div></article>
-    <article class="card"><img src="imagenes/menu/Multimedia%20(6).jpg" alt="Mojarra frita" loading="lazy"><span class="num">Entera</span><div class="in"><h3>Mojarra Frita</h3><p>Tres tamaños, con papas, ensalada y arroz.</p><span class="price">desde $230</span></div></article>
     <article class="card"><img src="imagenes/menu/Multimedia%20(8).jpg" alt="Mojarra a la diabla" loading="lazy"><span class="num">Picosa</span><div class="in"><h3>Mojarra a la Diabla</h3><p>Bañada en nuestra salsa diabla.</p><span class="price">desde $230</span></div></article>
     <article class="card"><img src="imagenes/menu/Multimedia%20(16).jpg" alt="Cazuela de mariscos" loading="lazy"><span class="num">De la casa</span><div class="in"><h3>Cazuela de Mariscos</h3><p>La receta de la casa, chica o grande.</p><span class="price">desde $135</span></div></article>
     <article class="card"><img src="imagenes/menu/Multimedia%20(14).jpg" alt="Micheladas con camarón" loading="lazy"><span class="num">Legendaria</span><div class="in"><h3>Michelada Camarón y Pulpo</h3><p>Un litro, escarchada y bien servida.</p><span class="price">$165</span></div></article>
@@ -480,7 +504,7 @@ h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.05;letter-spac
     </div>
 
     <div class="panel" id="mojarras" role="tabpanel">
-      <div class="side"><img src="imagenes/menu/Multimedia%20(8).jpg" alt="Mojarra a la diabla" loading="lazy"><span>Guarnición de papas, ensalada y arroz (según el tamaño).</span></div>
+      <div class="side"><img src="imagenes/menu/mojarra-frita.jpg" alt="Mojarra frita con aguacate" loading="lazy"><span>Guarnición de papas, ensalada y arroz (según el tamaño).</span></div>
       <div class="items">
         <div class="it sz"><h4>Mojarras Fritas</h4><div class="sizes"><span><em>CH</em>$230</span><span><em>MED</em>$250</span><span><em>GDE</em>$265</span></div></div>
         <div class="it sz"><h4>Mojarra Gratinada</h4><div class="sizes"><span><em>CH</em>$250</span><span><em>MED</em>$260</span><span><em>GDE</em>$275</span></div></div>
@@ -508,7 +532,7 @@ h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.05;letter-spac
     </div>
 
     <div class="panel" id="cocteles" role="tabpanel">
-      <div class="side"><img src="imagenes/menu/Multimedia%20(3).jpg" alt="Coctel y camarones frente al mural" loading="lazy"><span>Cocteles en tamaño chico, mediano y grande.</span></div>
+      <div class="side"><img src="imagenes/menu/coctel-empanizados.jpg" alt="Coctel de camarón y camarones empanizados" loading="lazy"><span>Cocteles en tamaño chico, mediano y grande.</span></div>
       <div class="items">
         <div class="it sz"><h4>Coctel de Camarón</h4><div class="sizes"><span><em>CH</em>$130</span><span><em>MD</em>$160</span><span><em>GDE</em>$180</span></div></div>
         <div class="it sz"><h4>Coctel Tricampechano</h4><div class="sizes"><span><em>CH</em>$130</span><span><em>MD</em>$160</span><span><em>GDE</em>$180</span></div></div>
@@ -617,6 +641,8 @@ h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.05;letter-spac
   <div class="wrap">
     <div class="gal-head"><p class="kicker">Galería</p><h2 class="h2" data-split>Recién salido <span class="serif">de la cocina</span></h2><p>Toca cualquier foto para verla en grande.</p></div>
     <div class="mosaic" id="mosaic">
+      <a href="imagenes/menu/coctel-empanizados.jpg" class="glb" data-gallery="g" data-c="Coctel y camarones empanizados"><img src="imagenes/menu/coctel-empanizados.jpg" alt="Coctel de camarón y camarones empanizados frente al mural" loading="lazy"></a>
+      <a href="imagenes/menu/mojarra-frita.jpg" class="glb" data-gallery="g" data-c="Mojarra frita"><img src="imagenes/menu/mojarra-frita.jpg" alt="Mojarra frita con aguacate y ensalada" loading="lazy"></a>
       <a href="imagenes/menu/Multimedia%20(9).jpg" class="glb" data-gallery="g" data-c="Especialidad de camarón"><img src="imagenes/menu/Multimedia%20(9).jpg" alt="Especialidad de camarón" loading="lazy"></a>
       <a href="imagenes/menu/Multimedia%20(2).jpg" class="glb" data-gallery="g" data-c="Camarones empanizados"><img src="imagenes/menu/Multimedia%20(2).jpg" alt="Camarones empanizados" loading="lazy"></a>
       <a href="imagenes/menu/Multimedia%20(12).jpg" class="glb" data-gallery="g" data-c="Gratinado de la casa"><img src="imagenes/menu/Multimedia%20(12).jpg" alt="Gratinado de la casa" loading="lazy"></a>
@@ -864,6 +890,83 @@ h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.05;letter-spac
   <a href="#menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg>Menú</a>
   <button id="dockCart" aria-label="Ver tu pedido"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><i id="dockN"></i>Pedido</button>
 </nav>
+<style>
+/* Rifa: modal publicitario */
+.rifa{position:fixed;inset:0;z-index:1010;display:grid;place-items:center;padding:16px;perspective:1400px}
+.rifa[hidden]{display:none}
+.rifa-bg{position:absolute;inset:0;background:rgba(2,14,20,.72);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);opacity:0;transition:opacity .45s}
+.rifa.on .rifa-bg{opacity:1}
+.rifa-card{position:relative;width:min(900px,100%);max-height:calc(100svh - 32px);overflow:auto;overscroll-behavior:contain;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);background:var(--foam);color:var(--ink);border-radius:28px;box-shadow:0 50px 120px -30px rgba(0,0,0,.85);opacity:0;transform:translateY(50px) scale(.9) rotateX(14deg);transition:opacity .5s var(--ease),transform .7s var(--ease)}
+.rifa.on .rifa-card{opacity:1;transform:none}
+.lights{position:absolute;top:0;left:0;right:0;z-index:4;display:flex;justify-content:space-around;pointer-events:none;padding:0 18px}
+.lights::before{content:'';position:absolute;left:0;right:0;top:4px;height:12px;border-bottom:2px solid rgba(6,33,43,.35);border-radius:0 0 50% 50%}
+.lights i{position:relative;width:10px;height:15px;margin-top:9px;border-radius:50% 50% 45% 45%;background:var(--c);box-shadow:0 0 14px 2px var(--c);animation:blink 1.4s ease-in-out infinite}
+.lights i:nth-child(4n+1){--c:#ff5a3c}.lights i:nth-child(4n+2){--c:#d4f25a;animation-delay:.35s}.lights i:nth-child(4n+3){--c:#ffd25a;animation-delay:.7s}.lights i:nth-child(4n){--c:#5ad1ff;animation-delay:1.05s}
+@keyframes blink{50%{opacity:.35;box-shadow:0 0 4px var(--c)}}
+.rifa-x{position:absolute;top:14px;right:14px;z-index:5;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.92);color:var(--ink);display:grid;place-items:center;box-shadow:0 8px 20px -8px rgba(0,0,0,.4)}
+.rifa-x svg{width:18px;height:18px}
+.rifa-pic{position:relative;min-height:100%;overflow:hidden;background:var(--deep)}
+.rifa-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:rkb 14s ease-in-out infinite alternate}
+@keyframes rkb{to{transform:scale(1.12) translate(-2%,2%)}}
+.rifa-pic::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,22,31,.2),transparent 40%,rgba(4,22,31,.55))}
+.rifa-badge{position:absolute;z-index:3;left:16px;bottom:16px;background:var(--coral);color:#fff;font-weight:800;border-radius:100px;padding:8px 16px;box-shadow:0 10px 24px -8px rgba(255,90,60,.8);animation:bob 3s ease-in-out infinite}
+.snow{position:absolute;inset:0;z-index:2;pointer-events:none;overflow:hidden}
+.snow i{position:absolute;top:-10px;border-radius:50%;background:#fff;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(30px,720px)}}
+.rifa-pic{container-type:size}
+.rifa-body{padding:34px 30px 28px}
+.rifa-k{font-weight:800;font-size:.85rem;color:var(--coral)}
+.rifa-body h3{font-size:clamp(1.7rem,3.6vw,2.4rem);margin:6px 0 10px}
+.rifa-body h3 em{font-family:var(--serif);font-weight:400;color:var(--coral)}
+.rifa-lead{color:var(--mute);margin-bottom:12px}
+.rifa-steps{list-style:none;counter-reset:st;display:grid;gap:10px;margin-bottom:16px}
+.rifa-steps li{counter-increment:st;position:relative;padding-left:42px;font-size:.95rem;line-height:1.45}
+.rifa-steps li::before{content:counter(st);position:absolute;left:0;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--ink);color:var(--lime);font-weight:800;display:grid;place-items:center;font-size:.9rem}
+.rifa-dates{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:16px}
+.rifa-dates div{background:#fff;border-radius:14px;padding:10px 12px}
+.rifa-dates small{display:block;font-size:.75rem;color:var(--mute);font-weight:700}
+.rifa-dates b{display:block;font-size:.98rem}
+.rifa-dates span{display:block;font-size:.78rem;font-weight:800;color:var(--coral);margin-top:2px}
+.rifa-wa{width:100%;background:#25d366;color:#fff;box-shadow:0 14px 30px -12px rgba(37,211,102,.7)}
+.rifa-wa:hover{transform:translateY(-3px)}
+.rifa-wa svg{width:22px;height:22px}
+.rifa-more{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:12px;font-size:.85rem}
+.rifa-more a{font-weight:700;color:var(--sea);text-decoration:underline;text-underline-offset:3px}
+.rifa-more span{color:var(--mute)}
+@media(max-width:720px){.rifa{padding:10px;align-items:end}.rifa-card{grid-template-columns:1fr;border-radius:26px}.rifa-pic{min-height:0;aspect-ratio:16/11}.rifa-body{padding:22px 20px 22px}}
+/* Botón flotante de la rifa */
+.rifa-fab{position:fixed;left:20px;bottom:80px;z-index:994;display:flex;align-items:center;gap:8px;min-height:48px;padding:0 18px 0 14px;border-radius:100px;background:linear-gradient(120deg,var(--coral),#ff8a5b);color:#fff;font-weight:800;font-size:.9rem;box-shadow:0 14px 30px -10px rgba(255,90,60,.75);transform:translateX(-150%);transition:transform .8s var(--ease)}
+.rifa-fab.on{transform:none}
+.rifa-fab svg{width:22px;height:22px;animation:wig 1.8s ease-in-out infinite}
+.rifa-fab::after{content:'';position:absolute;inset:0;border-radius:inherit;border:2px solid var(--coral);animation:ping 2.4s infinite}
+@media(max-width:760px){.rifa-fab{left:10px;bottom:142px;min-height:44px;padding:0 14px 0 12px;font-size:.82rem}}
+</style>
+<div class="rifa" id="rifa" role="dialog" aria-modal="true" aria-labelledby="rifaT" hidden>
+  <div class="rifa-bg" data-rclose></div>
+  <div class="rifa-card" data-lenis-prevent>
+    <div class="lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <button class="rifa-x" type="button" data-rclose aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <div class="rifa-pic"><img src="imagenes/promo/charola-navidena.jpg" alt="Charola de mariscos con camarones, pulpo, pepino y cerveza"><div class="snow" id="rifaSnow" aria-hidden="true"></div><span class="rifa-badge">3 ganadores</span></div>
+    <div class="rifa-body">
+      <p class="rifa-k">Promoción navideña · Mr. Marez</p>
+      <h3 id="rifaT">¡Gana una <em>charola</em> de mariscos!</h3>
+      <p class="rifa-lead">Participar es muy sencillo:</p>
+      <ol class="rifa-steps">
+        <li><b>Mándanos WhatsApp</b> a Mr. Marez al 246 209 0082 para quedar registrado.</li>
+        <li><b>Comparte</b> nuestra foto de la charola u otra foto de la marisquería en tu perfil.</li>
+        <li><b>Etiquétanos</b> y da tu opinión de nosotros.</li>
+        <li>Si tu publicación tiene <b>más de 80 likes</b>, ¡te puedes ganar la charola! Serán 3 ganadores.</li>
+      </ol>
+      <div class="rifa-dates">
+        <div><small>Registro · cupo ilimitado</small><b>Hasta el 12 de diciembre</b><span id="rifaLeft"></span></div>
+        <div><small>Fecha límite de likes</small><b>24 de diciembre</b></div>
+      </div>
+      <a class="btn rifa-wa" href="https://wa.me/522462090082?text=Hola%20Mr.%20Marez%2C%20quiero%20participar%20en%20la%20rifa%20de%20la%20charola%20navide%C3%B1a" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5.1-1.1.1-1.7-.1-2.6-.9-4.5-3.2-5.2-4.3-.3-.5-.9-1.6-.9-2.7 0-1.2.6-1.8.9-2 .2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.6 1 1.3 1.7 2.3 2.3.3.2.5.1.6 0l.8-1c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.3.1.2.1.7-.1 1.2z"/></svg>Quiero participar</a>
+      <div class="rifa-more"><a href="imagenes/promo/charola-navidena.jpg" target="_blank" rel="noopener" download="charola-navidena-mr-marez.jpg">Descargar la foto de la charola</a><span>WhatsApp: 246 209 0082</span></div>
+    </div>
+  </div>
+</div>
+<button class="rifa-fab" id="rifaFab" type="button" data-rifa aria-label="Ver la rifa de la charola navideña"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="5" rx="1"/><path d="M5 13v8h14v-8M12 8v13M12 8c-2-4-6-4-6-1.5S10 8 12 8zm0 0c2-4 6-4 6-1.5S14 8 12 8z"/></svg>Rifa navideña</button>
 <div class="progress" id="progress"></div>
 <button class="motion" id="motion" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></svg><span id="motionT">Activar movimiento 3D</span></button>
 <style>
@@ -1080,7 +1183,7 @@ function sea3d() {
     fragmentShader: 'void main(){ float d = length(gl_PointCoord - .5); if (d > .5) discard; gl_FragColor = vec4(.7, 1.0, .9, (.5 - d) * 1.1); }' });
   scene.add(new THREE.Points(pg, pm));
   // Platillos flotando en 3D (tarjetas con esquinas redondeadas)
-  const PICS = ['Multimedia%20(2)', 'Multimedia%20(13)', 'Multimedia%20(6)', 'Multimedia%20(14)', 'Multimedia%20(16)', 'Multimedia%20(9)', 'Multimedia%20(19)', 'Multimedia%20(15)', 'Multimedia%20(7)', 'Multimedia%20(12)'];
+  const PICS = ['coctel-empanizados', 'mojarra-frita', 'Multimedia%20(2)', 'Multimedia%20(13)', 'Multimedia%20(6)', 'Multimedia%20(14)', 'Multimedia%20(16)', 'Multimedia%20(9)', 'Multimedia%20(19)', 'Multimedia%20(15)', 'Multimedia%20(7)', 'Multimedia%20(12)'];
   const mob = innerWidth < 700, CN = mob ? 6 : 10, cardGeo = new THREE.PlaneGeometry(1, 1.333), tload = new THREE.TextureLoader(), CARDS = [];
   const cvs = 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }';
   const cfs = 'uniform sampler2D map; uniform float o; uniform vec2 rep; uniform vec2 off; varying vec2 vUv; float rb(vec2 p, vec2 b, float r){ vec2 q = abs(p) - b + r; return length(max(q,0.0)) + min(max(q.x,q.y),0.0) - r; } void main(){ vec2 p = (vUv - .5) * vec2(1.0,1.333); float d = rb(p, vec2(.5,.6665), .06); float a = 1.0 - smoothstep(-.004,.004,d); float edge = smoothstep(-.035,0.0,d) * a; vec3 c = texture2D(map, vUv*rep + off).rgb * .92 + vec3(.6,1.0,.95) * edge * .4; gl_FragColor = vec4(c, a*o); }';
@@ -1215,7 +1318,7 @@ if (!reduce) requestAnimationFrame(flow);
 /* ================= Carrusel 3D 360° ================= */
 const DISH = [
   ['Multimedia%20(1)', 'Camarones a la Diabla', '$210'], ['Multimedia%20(19)', 'Camarones Empanizados', '$220'],
-  ['Multimedia%20(13)', 'Coctel de Camarón', 'desde $130'], ['Multimedia%20(6)', 'Mojarra Frita', 'desde $230'],
+  ['coctel-empanizados', 'Coctel y Camarones Empanizados', '$130 · $220'], ['Multimedia%20(13)', 'Coctel de Camarón', 'desde $130'], ['mojarra-frita', 'Mojarra Frita', 'desde $230'],
   ['Multimedia%20(16)', 'Cazuela de Mariscos', 'desde $135'], ['Multimedia%20(14)', 'Michelada Camarón y Pulpo', '$165'],
   ['Multimedia%20(9)', 'Especialidad de camarón', 'Pregunta por ella'], ['Multimedia%20(12)', 'Gratinado de la casa', 'Pregunta por él'],
   ['Multimedia%20(15)', 'Tostada de camarón', 'Pregunta por ella'], ['Multimedia', 'Desayunos', '9:00 a 12:00']
@@ -1358,6 +1461,39 @@ function search() {
 }
 q.addEventListener('input', search);
 $('#qClear').addEventListener('click', () => { q.value = ''; search(); q.focus(); });
+
+/* ================= Rifa: charola navideña (modal publicitario) ================= */
+const rifa = $('#rifa'), rifaFab = $('#rifaFab');
+const mxToday = () => { try { return new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Mexico_City', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date()); } catch (e) { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); } };
+const RIFA_REG = '2026-12-12', RIFA_END = '2026-12-24', hoy = mxToday();
+if (hoy > RIFA_END) { [rifa, rifaFab, $('#promo')].forEach(e => e && e.remove()); $$('[data-rifa]').forEach(e => e.remove()); }
+else {
+  const left = Math.round((Date.parse(RIFA_REG) - Date.parse(hoy)) / 864e5);
+  $('#rifaLeft').textContent = left > 1 ? `Faltan ${left} días` : left === 1 ? 'Queda 1 día' : left === 0 ? '¡Hoy es el último día!' : 'Registro cerrado';
+  const snow = $('#rifaSnow');
+  for (let i = 0; i < 30; i++) { const f = document.createElement('i'); const z = R(3, 8); Object.assign(f.style, { left: R(-5, 100) + '%', width: z + 'px', height: z + 'px', opacity: R(.45, .95).toFixed(2), animationDuration: R(5, 11).toFixed(1) + 's', animationDelay: -R(0, 11).toFixed(1) + 's' }); snow.appendChild(f); }
+  let rifaPrev = null;
+  const openRifa = on => {
+    if (on) {
+      if (!rifa.hidden) return;
+      rifaPrev = document.activeElement; rifa.hidden = false; document.body.style.overflow = 'hidden'; if (lenis) lenis.stop();
+      requestAnimationFrame(() => requestAnimationFrame(() => rifa.classList.add('on')));
+      setTimeout(() => $('.rifa-x').focus(), 400);
+    } else {
+      if (rifa.hidden) return;
+      rifa.classList.remove('on'); document.body.style.overflow = ''; if (lenis) lenis.start();
+      setTimeout(() => { rifa.hidden = true; }, 500);
+      try { localStorage.setItem('mrmarez-rifa', String(Date.now())); } catch (e) {}
+      if (rifaPrev && rifaPrev.focus) rifaPrev.focus();
+    }
+  };
+  rifa.addEventListener('click', e => { if (e.target.closest('[data-rclose]')) openRifa(false); });
+  addEventListener('keydown', e => { if (e.key === 'Escape') openRifa(false); });
+  $$('[data-rifa]').forEach(b => b.addEventListener('click', e => { e.preventDefault(); toggleNav(false); openRifa(true); }));
+  setTimeout(() => rifaFab.classList.add('on'), 4200);
+  let seen = 0; try { seen = +localStorage.getItem('mrmarez-rifa') || 0; } catch (e) {}
+  if (Date.now() - seen > 12 * 36e5) setTimeout(() => { if (!sheet.classList.contains('on') && !mnav.classList.contains('on')) openRifa(true); }, 6500);
+}
 
 /* ================= Brillo holográfico en imágenes ================= */
 $$('.card, .mosaic a, .panel3d, .side').forEach(el => { const h = document.createElement('i'); h.className = 'holo'; const sp = el.querySelector(':scope > span:not(.num)'); el.insertBefore(h, sp && el.classList.contains('side') ? sp : null); });
